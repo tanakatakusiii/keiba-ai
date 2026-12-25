@@ -50,6 +50,7 @@ td.num{font-variant-numeric:tabular-nums}
 .memo li.pl{color:var(--accent)}.memo li.pl::before{content:"＋"}.memo li.mi{color:var(--dirt)}.memo li.mi::before{content:"－"}
 .memo li.lz{background:none;border:1px solid var(--accent);color:var(--accent)}.memo li.lz a{color:inherit}
 .mk{color:var(--accent);font-weight:700;width:2em;text-align:center}
+.sa{margin-left:6px;font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap}
 .fx-tag{display:inline-block;margin-left:6px;font-size:11px;line-height:1.5;padding:0 6px;border-radius:999px;border:1px solid var(--muted);color:var(--muted);vertical-align:middle;font-weight:400}
 .combos{margin-top:10px;font-size:14px}.combos summary{cursor:pointer;font-weight:600;font-size:14px}.combos .charts{margin-top:8px}
 table.cmb td.cnm{white-space:normal}.cx{margin:0 3px;color:var(--muted)}table.cmb .waku{width:20px;height:20px;margin-right:3px}
